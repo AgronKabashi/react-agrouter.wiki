@@ -3,9 +3,9 @@
 import { Router } from "react-agrouter";
 import routes from "./routes";
 
-ReactDOM.render(<Provider store={store}>
+...
   <Router routes={routes} />
-</Provider>, document.body);
+...
 ```
 
 ### Using RouteView
