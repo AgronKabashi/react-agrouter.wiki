@@ -7,6 +7,7 @@ import routes from "./routes";
   <Router routes={routes} />
 ...
 ```
+For documentation regarding setting up routes, please [head over to agrouter's Wiki pages.](https://github.com/AgronKabashi/agrouter/wiki/Configuring-Routes)
 
 
 ### Linking
