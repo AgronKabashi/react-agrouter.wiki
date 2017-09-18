@@ -2,7 +2,7 @@ RouteViews represents a view/content for a specific route segment.
 
 When agrouter processes an uri it will generate an array with data for each segment. The data is filtered and out we get a new array with the results of those route segments that contain React components.
 
-For instance, if the user navigates to `/about` the final result of that process could be':
+For instance, if the user navigates to `/about` the final result of that process could be:
 ```js
 [HomeComponent, AboutComponent]
 ```
