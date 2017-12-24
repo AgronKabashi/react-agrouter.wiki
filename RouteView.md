@@ -43,12 +43,11 @@ const HomeComponent = () => (
 ```
 
 ```jsx
+import { ROUTE_ACTION } from "react-agrouter";
 export default {
   "/": {
-    action: () => <HomeComponent />,
-    routes: {
-      "detailed": () => <span>This will show inside a RouteView component if the parent has one</span>
-    }
+    [ROUTE_ACTION]: () => <HomeComponent />,
+    "detailed": () => <span>This will show inside a RouteView component if the parent has one</span>
   }
 };
 
