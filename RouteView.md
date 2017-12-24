@@ -68,13 +68,12 @@ export default {
 ```
 
 ```jsx
+import { ROUTE_ACTION } from "react-agrouter";
 // RouteViews can also be used in the route configuration
 export default {
   "/": {
-    action: () => <RouteView>Default content</RouteView>,
-    routes: {
-      "detailed": () => <span>This will show inside a RouteView component if the parent has one</span>
-    }
+    [ROUTE_ACTION]: () => <RouteView>Default content</RouteView>,
+    "detailed": () => <span>This will show inside a RouteView component if the parent has one</span>
   }
 };
 ```
